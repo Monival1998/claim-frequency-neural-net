@@ -1,0 +1,5 @@
+model,test_poisson_deviance,deviance_explained_pct,predicted_over_observed
+Intercept only,0.6240,0.0,1.009
+Poisson GLM,0.5931,5.0,1.009
+Gradient boosting,0.5729,8.2,1.007
+Neural net (5-seed average),0.5793,7.2,0.969
